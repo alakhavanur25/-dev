@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Web Sitem</h1>
+
+    <a href="https://tr.wikipedia.org/wiki/Hogwarts">
+        <img src="HOGWARTS.jpg" alt="HOGWARTS" width="500" height="500">
+    </a>
+
+    <ul>
+        <li>GRYFFINDOR</li>
+        <li>SLYTHERIN</li>
+        <li>HUFFLEPUFF</li>
+        <li>RAVENCLAW</li>
+    </ul>
+</body>
+</html>

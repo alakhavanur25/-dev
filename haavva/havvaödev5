@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ders 2 - Kayıt Tablosu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #aaa;
+            padding: 8px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+        }
+        .geldi {
+            color: green;
+            font-weight: bold;
+        }
+        .gelmedi {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Ders 2 Katılım Listesi</h2>
+
+    <table>
+        <tr>
+            <th>Fotoğraf</th>
+            <th>Ad</th>
+            <th>Soyad</th>
+            <th>Geldi / Gelmedi</th>
+        </tr>
+        <tr>
+            <td><img src="foto1.jpg" alt="Fotoğraf 1"></td>
+            <td>Ahmet</td>
+            <td>Yılmaz</td>
+            <td class="geldi">Geldi</td>
+        </tr>
+        <tr>
+            <td><img src="foto2.jpg" alt="Fotoğraf 2"></td>
+            <td>Ayşe</td>
+            <td>Demir</td>
+            <td class="gelmedi">Gelmedi</td>
+        </tr>
+    </table>
+
+</body>
+</html>

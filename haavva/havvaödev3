@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<h1>Formlar</h1>
+<form action="*">
+ Adınız:<input type="text" name="Ad" ><br><br>
+ Şifre gir <input type="password" name="Şifre" ><br><br> 
+ <input type="submit" value="Gönder">
+<input type="reset" value="sıfırla"><br><br>
+mesajınız:<br>
+<textarea name="mesaj" style="width:200px; height:244px;"></textarea>
+<input type="file" name="dosya"><br><br>
+
+<select name="seçim">         
+   <option value="2">Fiat</option>
+   <option value="2">Toyota</option>
+   <option value="3">Merso</option>
+</select><br><br>
+<p> Cinsiyetiniz nedir?<p> 
+<input type="radio" value="erkek" >erkek
+<input type="radio" value="Kadın"name="Cinsiyet">Kadın<br><br>
+
+
+
+
+</form>
+
+</body>
+</html>
